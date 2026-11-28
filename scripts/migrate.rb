@@ -34,8 +34,7 @@
 # transforms, the script now:
 #   * Hardens validation into explicit PASS/FAIL assertions that FAIL THE RUN
 #     (exit 1): input==output count, all required frontmatter present, zero
-#     leftover <article-*>, zero CONVERSION GAPS, and "good and evil" fully
-#     consolidated to "good-and-evil".
+#     leftover <article-*>, zero CONVERSION GAPS, and every multi-word tag hyphenated.
 #   * Writes a machine-readable content-audit CSV (default tmp/migration-audit.csv)
 #     — the triage hand-off for the manual fix pass (#129) and graceful display
 #     (#135). One row per article: cover status/width, missing description /
@@ -378,7 +377,7 @@ module Migrate
       flags << "no `preview` — description generated from first paragraph"
     end
 
-    tags = Array(fm["tags"]).map { |t| t == "good and evil" ? "good-and-evil" : t }
+    tags = Array(fm["tags"]).map { |t| t.strip.gsub(/\s+/, "-") }
     out["tags"] = tags unless tags.empty?
 
     cover = (fm["cover"] || fm["image"]).to_s.strip
@@ -446,7 +445,7 @@ module Migrate
       figures_missing_alt: figs_no_alt,
       legacy_tokens: new_body.scan(LEGACY_TOKEN_RE).map(&:downcase).uniq.sort,
       bare_angle_urls: new_body.scan(BARE_ANGLE_URL_RE).size,
-      bad_tags: Array(new_fm["tags"]).select { |t| t == "good and evil" },
+      bad_tags: Array(new_fm["tags"]).select { |t| t.include?(" ") },
       flags: fm_flags + warnings
     }
   end
@@ -623,7 +622,7 @@ module Migrate
       ["All required frontmatter present", results.all? { |r| r[:missing_required].empty? }],
       ["Zero unconverted <article-*> components", results.all? { |r| r[:leftover_components].empty? }],
       ["Zero conversion gaps (<img>/<nuxt-link>/<iframe>)", results.all? { |r| r[:gaps].empty? }],
-      ["Tag 'good and evil' fully consolidated", results.all? { |r| r[:bad_tags].empty? }]
+      ["No tag contains a space", results.all? { |r| r[:bad_tags].empty? }]
     ]
     all_passed = assertions.all? { |_, pass| pass }
 

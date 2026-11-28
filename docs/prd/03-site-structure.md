@@ -103,6 +103,7 @@ Article content with Hugo shortcodes...
 - `slug` added explicitly to preserve existing URL structure
 - `basename` and `iso8601Date` fields removed (not needed in Hugo)
 - Vue component syntax converted to Hugo shortcodes
+- Multi-word tags hyphenated (`bible first` → `bible-first`); templates show them with spaces
 
 ---
 

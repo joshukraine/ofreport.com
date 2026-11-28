@@ -4,7 +4,7 @@ date: "{{ with findRE `^\d{4}-\d{2}-\d{2}` .File.ContentBaseName 1 }}{{ index . 
 author: "Joshua Steele"
 description: >-
   TODO: Add a brief summary for listings and meta tags.
-tags: []
+tags: [] # lowercase; hyphenate multi-word tags (bible-first)
 cover: ""
 caption: ""
 pdf: ""
