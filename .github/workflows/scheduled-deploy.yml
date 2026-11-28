@@ -1,0 +1,30 @@
+name: Scheduled Deploy
+
+# The site is static, so future-dated posts (and their date-gated archive
+# entries) only appear when a production build runs on or after their date.
+# This triggers a Netlify production build of main once a day so they publish
+# on schedule without anyone deploying by hand. Undated (date-only) frontmatter
+# is midnight UTC, so a 05:00 UTC run (07:00 Kyiv) includes anything dated today.
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  trigger-build:
+    name: Trigger Netlify Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: POST to Netlify build hook
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$NETLIFY_BUILD_HOOK" ]; then
+            echo "::error::NETLIFY_BUILD_HOOK secret is not set"
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST -d '{}' \
+            "${NETLIFY_BUILD_HOOK}?trigger_title=Scheduled+daily+build+%28GitHub+Actions%29"
