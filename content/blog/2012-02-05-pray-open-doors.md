@@ -7,7 +7,7 @@ tags:
 - newsletter
 - family
 - cmo
-- bible first
+- bible-first
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573568056/OFReport/2012-02-05-pray-open-doors/IMG_2056-12-6_rdjtjt.jpg
 caption: 'From the left: Ivan, Marian, and Taras, three of our most faithful attendees at English Club.'
 pdf: OFR-Feb-2012.pdf

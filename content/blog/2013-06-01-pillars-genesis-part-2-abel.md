@@ -4,8 +4,8 @@ date: '2013-06-01'
 author: Joshua Steele
 description: Abel’s offering of a lamb in Genesis 4 clearly represents the payment God requires to atone for (that is, cover) sin. Only innocent blood possesses the judicial power to effectively remove sin. (See Leviticus 17:11, Hebrews 9:22)
 tags:
-- bible first
-- seven pillars
+- bible-first
+- seven-pillars
 slug: 2013-06-01-pillars-genesis-part-2-abel
 ---
 

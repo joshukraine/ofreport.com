@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: After breaking last week for the Ukrainian Christmas (here in Ukraine they celebrate on the 6th and 7th of January), we prepared for English Club and ABS (Audio Bible Study) this week with anticipation.
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 slug: 2009-01-15-keeping-busy
 ---

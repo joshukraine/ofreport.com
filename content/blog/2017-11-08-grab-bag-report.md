@@ -6,7 +6,7 @@ description: There are months when so much is going on, it’s hard to find time
 tags:
 - newsletter
 - good-and-evil
-- bible first
+- bible-first
 - family
 - photos
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573399280/OFReport/2017-11-08-grab-bag-report/grab-bag-cover-2000w_qwgkyh.jpg

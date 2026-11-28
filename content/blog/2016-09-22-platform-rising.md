@@ -6,7 +6,7 @@ description: When I first came to Ukraine over 15 years ago, my initial goal was
 tags:
 - newsletter
 - family
-- bible first
+- bible-first
 - good-and-evil
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573555930/OFReport/2016-09-22-platform-rising/josh-preaching-cmo-2016_ulanjs.jpg
 caption: Preaching the Gospel after a film showing in the Carpathian village of Scherbovets.

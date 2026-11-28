@@ -4,7 +4,7 @@ date: '2012-12-28'
 author: Joshua Steele
 description: I am told that most young ladies receive a pleasant sort of shock when they learn of a secret admirer. Kelsie was no exception. She, too, had experienced some disappointments before meeting me and had wondered if a man of godly character would ever pursue her. Now, as her father handed over the rolled up parchment, she loosened the ribbon and read my invitation.
 tags:
-- love story
+- love-story
 slug: 2012-12-28-love-story-part-5
 ---
 

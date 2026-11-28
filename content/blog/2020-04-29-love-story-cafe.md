@@ -4,7 +4,7 @@ date: '2020-04-29'
 author: Kelsie Steele
 description: 'Dinnerware clinked and the chic restaurant dining room hummed with the activity of about 50 people: couples dressed up to celebrate the 14th of February over a special dinner. “The Love Story Cafe”, a Valentine’s outreach hosted by God’s Design Church, was in full progress. Josh and I had supplied the “love story” part a few minutes earlier.'
 tags:
-- love story
+- love-story
 - ministry
 - photos
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1588164627/OFReport/2020-04-29-love-story-cafe/love-story-cafe-12-6_ol9d4r.jpg

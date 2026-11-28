@@ -7,7 +7,7 @@ tags:
 - ministry
 - photos
 - video
-- bible first
+- bible-first
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573400861/OFReport/2017-06-29-lviv-rope-course/rope-course-12-6_xxdjsy.jpg
 caption: Lviv has recently gained some nice outdoor attractions, including a rope course. Check out this collection of photos from our weekend excursion!
 slug: 2017-06-29-lviv-rope-course

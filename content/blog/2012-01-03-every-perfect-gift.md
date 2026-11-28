@@ -7,7 +7,7 @@ tags:
 - newsletter
 - family
 - cmo
-- bible first
+- bible-first
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573583924/OFReport/2012-01-03-every-perfect-gift/fall-family-2011-12-6_tecvk5.jpg
 caption: 'Happy New Year from the Steele family! From left: Hosanna (1), Kelsie, Rebekah (4), Joshua, Abigail (6)'
 pdf: OFR-Jan-2012.pdf

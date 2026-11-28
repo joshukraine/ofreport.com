@@ -6,7 +6,7 @@ description: One of the most common questions I am asked as a missionary is how 
 tags:
 - newsletter
 - family
-- bible first
+- bible-first
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573572104/OFReport/2016-12-31-translators/IMG_1900-12-6_kxzjlk.jpg
 caption: Every morning on weekdays, Abigail and I read through a portion of Bible First.<br>We are now on Lesson 10!
 pdf: OFR-Nov-Dec-2016.pdf

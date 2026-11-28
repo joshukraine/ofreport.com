@@ -5,7 +5,7 @@ author: Kelsie Steele
 description: Joshua and I have often expressed how much we wished we had written our love story in a more detailed manner. Outside of a short newsletter version for our missionary report, we have never recorded all that God did in bringing us together.
 tags:
 - family
-- love story
+- love-story
 slug: 2009-03-02-our-love-story
 ---
 

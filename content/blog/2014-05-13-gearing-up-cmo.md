@@ -6,7 +6,7 @@ description: The April/May issue of our newsletter, Overseas Field Report, is 
 tags:
 - newsletter
 - cmo
-- bible first
+- bible-first
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573560131/OFReport/2014-05-13-gearing-up-cmo/IMG_4615-12-6_rclemh.jpg
 caption: Carpathian Mountain Outreach 2014 will begin in just over a month. This will be our 8th project, and we’re excited to see what God will do in western Ukraine this year!
 pdf: OFR-Apr-May-2014.pdf

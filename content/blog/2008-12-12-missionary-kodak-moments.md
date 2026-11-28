@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: Our second evening of English Club and Bible teaching went off very well! 11 people came to participate in the evening’s events, most of whom were present for the teaching of the Word!
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 - photos
 slug: 2008-12-12-missionary-kodak-moments

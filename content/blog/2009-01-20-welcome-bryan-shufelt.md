@@ -4,7 +4,7 @@ date: '2009-01-20'
 author: Joshua Steele
 description: 'This week, we are excited to announce the arrival of a new ETO team member: missionary Bryan Shufelt. Bryan served here in Ukraine with us during CMO 2006, and proved himself a capable and faithful minister of the Gospel. Bryan is sent out Fairpark Baptist Church in Fort Worth, Texas.'
 tags:
-- bryan shufelt
+- bryan-shufelt
 - ministry
 slug: 2009-01-20-welcome-bryan-shufelt
 ---

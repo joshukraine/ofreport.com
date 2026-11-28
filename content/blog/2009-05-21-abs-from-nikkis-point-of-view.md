@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: '“Nikki” is what we have affectionately dubbed our Nikon D40 camera. Every Tuesday, she goes with us to English Club and Bible study to help document the evening’s events. The following are a few of her shots from recent weeks.'
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 - photos
 slug: 2009-05-21-abs-from-nikkis-point-of-view

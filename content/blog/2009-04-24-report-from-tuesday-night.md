@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: Each Tuesday evening, we continue to meet together with Ukrainians for English Club and Audio Bible Study. (ABS)  “Audio” refers to the fact that each time Joshua, Jessie, or another missionary preaches from the Word of God, the messages are being recorded in digital format so that multiple Ukrainians can have access to them over time.
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 - photos
 slug: 2009-04-24-report-from-tuesday-night
