@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: The postal worker’s eyes widened as I handed her my 3 large stacks of business envelopes. “So many lovers to write to, eh?”, the gray-headed gentleman next to me teased with a twinkle in his eye. I don’t usually enjoy trips to the Ukrainian Post Office, but this one was important.
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 slug: 2008-12-08-an-evening-of-christian-fellowship
 ---

@@ -9,7 +9,7 @@ tags:
   - ministry
   - ugo
   - good-and-evil
-  - bible first
+  - bible-first
   - ukraine
   - family
 cover: "https://res.cloudinary.com/dnkvsijzu/image/upload/v1795533990/OFReport/2026-12-02-not-forgotten/ofr-nov-dec-cover_gybevu"

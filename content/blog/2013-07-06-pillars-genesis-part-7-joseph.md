@@ -4,8 +4,8 @@ date: '2013-07-06'
 author: Joshua Steele
 description: The following is an excerpt taken from the twentieth and final lesson of Bible First.
 tags:
-- bible first
-- seven pillars
+- bible-first
+- seven-pillars
 slug: 2013-07-06-pillars-genesis-part-7-joseph
 ---
 

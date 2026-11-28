@@ -5,7 +5,7 @@ author: Joshua Steele
 description: With all that’s been going on of late in the political world, I decided to pull out my copy of The Law by Frederic Bastiat and read through it again. The Law is a very short book (sometimes even referred to as “pamphlet”) but it is truly revolutionary in the strictest sense of the word.
 tags:
 - economics
-- frederic bastiat
+- frederic-bastiat
 slug: 2008-12-03-have-you-read-the-law
 ---
 

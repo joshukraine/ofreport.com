@@ -32,7 +32,7 @@ able to understand, debug, and modify the script. The transformation tasks
    - Remove `<article-spacer>` instances
 
 4. **Fix tags:**
-   - Replace `good and evil` with `good-and-evil` in all tag arrays
+   - Hyphenate every multi-word tag (`good and evil` → `good-and-evil`, `bible first` → `bible-first`)
 
 5. **Write** transformed files to the Hugo project's `content/blog/` directory
 

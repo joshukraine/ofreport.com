@@ -4,7 +4,7 @@ date: '2012-12-07'
 author: Joshua Steele
 description: My introduction to Kelsie Powell was unlike anything I had previously imagined. When first I heard of her, we were about as far apart geographically as it is possible for any two people to be on this planet.
 tags:
-- love story
+- love-story
 slug: 2012-12-07-love-story-part-2
 ---
 

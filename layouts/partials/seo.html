@@ -7,9 +7,11 @@
   (params.ogImage, the front-page hero). Both run through the cloudinary-url
   "og" preset (c_fill,f_auto,h_630,q_auto,w_1200).
 */ -}}
-{{- $title := cond .IsHome site.Params.titleSuffix (printf "%s | %s" .Title site.Params.titleSuffix) -}}
+{{- $pageTitle := .Title -}}
+{{- if eq .Kind "term" }}{{ $pageTitle = partial "tag-label.html" .Data.Term | title }}{{ end -}}
+{{- $title := cond .IsHome site.Params.titleSuffix (printf "%s | %s" $pageTitle site.Params.titleSuffix) -}}
 {{- $description := or .Description site.Params.description -}}
-{{- $socialTitle := cond .IsHome site.Title .Title -}}
+{{- $socialTitle := cond .IsHome site.Title $pageTitle -}}
 {{- $ogType := cond (and .IsPage (eq .Section "blog")) "article" "website" -}}
 {{- $imageSrc := or .Params.cover site.Params.ogImage -}}
 {{- $ogImage := partial "cloudinary-url.html" (dict "src" $imageSrc "preset" "og") -}}

@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: In Ukraine, it is not uncommon to find people who think that prayer must be read from a book or recited from an already assembled collection. Many people often pray the Lord’s prayer in a repetitious fashion, but have little idea of telling their hearts to God. The simplicity of coming to God as a Father and asking for what you need, or offering thanksgiving and worship, is sometimes foreign to them.
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 - photos
 slug: 2009-03-19-pray-everyday-all-the-time-everywhere

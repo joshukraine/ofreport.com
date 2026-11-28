@@ -4,8 +4,8 @@ date: '2013-05-25'
 author: Joshua Steele
 description: Genesis introduces many significant characters, but seven individuals in particular clearly illustrate the Gospel message in story form. These men–Adam, Abel, Noah, Abraham, Isaac, Jacob and Joseph–are Genesis’ Seven Pillars. Their stories constitute the bulk of the Genesis narrative, each one presenting a different aspect of the Gospel and revealing God’s plan for the salvation of the world.
 tags:
-- bible first
-- seven pillars
+- bible-first
+- seven-pillars
 slug: 2013-05-25-pillars-genesis-part-1-adam
 ---
 

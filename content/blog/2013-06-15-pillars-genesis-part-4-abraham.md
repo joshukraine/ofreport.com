@@ -4,8 +4,8 @@ date: '2013-06-15'
 author: Joshua Steele
 description: Historically, men have sought God’s favor through their works. While this pursuit is theoretically legitimate, it is always found inadequate due to the presence of sin. Although righteous works are indeed pleasing to God, they cannot undo evil works.
 tags:
-- bible first
-- seven pillars
+- bible-first
+- seven-pillars
 slug: 2013-06-15-pillars-genesis-part-4-abraham
 ---
 

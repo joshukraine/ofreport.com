@@ -4,8 +4,8 @@ date: '2013-06-22'
 author: Joshua Steele
 description: 'After repeatedly promising Abraham that he would become a great nation, God fulfilled His word by giving Abraham a miracle son: Isaac. Given this background, one can only imagine the shock Abraham must have experienced when God commanded him to offer Isaac as a sacrifice. Not only was human sacrifice inconsistent with God’s previous commands regarding the sanctity of life, but this new directive seemed a contradiction of His promise to make Abraham the head of a great nation. How could there ever be such a nation if God’s promised child, Isaac, was to die?'
 tags:
-- bible first
-- seven pillars
+- bible-first
+- seven-pillars
 slug: 2013-06-22-pillars-genesis-part-5-isaac
 ---
 

@@ -5,7 +5,7 @@ author: Joshua Steele
 description: The May issue of our newsletter, Overseas Field Report, is now available. In this issue, we have the privilege of announcing some great news about our long-term presence here in Ukraine! We also bring you the very latest on the Bible First project, as well as an update on our ministry in Skole.
 tags:
 - newsletter
-- bible first
+- bible-first
 - ukraine
 - ministry
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573566507/OFReport/2012-05-01-registered/reg-card-12-6_waewmx.jpg

@@ -5,7 +5,7 @@ author: Joshua Steele
 description: Here in Ukraine, anyone who isn’t Catholic or Orthodox is considered a “sektant” (member of a sect or cult). The mere mention of attending an evangelical church is usually met with fear, skepticism and even anger.
 tags:
 - ministry
-- bible first
+- bible-first
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573569649/OFReport/2010-10-06-bible-first/DSC_2704-12-6_zvecyq.jpg
 slug: 2010-10-06-bible-first
 ---

@@ -4,7 +4,7 @@ date: '2009-04-14'
 author: Joshua Steele
 description: On March 18, 2001, I left the United States bound for Lviv, Ukraine, and the beginning of my work as a full-time missionary overseas. I was 21. At the time, marriage was not even on the radar for me. I had already purposed that I would first establish my work on the field - especially mastery of the language - before I even considered taking a wife. Within a year of my arrival on the field, I was preaching in Ukrainian, and ministering regularly with a local church in Lviv. While I was content to serve the Lord in singleness during that time, my days often seemed quite lonely.
 tags:
-- love story
+- love-story
 - family
 - photos
 slug: 2009-04-14-our-love-story-part-2

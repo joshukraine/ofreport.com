@@ -1,0 +1,6 @@
+{{- /*
+  Display form of a tag. Tags are hyphenated in front matter (`bible-first`) so
+  the term and its URL match; readers see spaces (`bible first`). Callers add
+  `| title` for headings. Usage: partial "tag-label.html" "bible-first"
+*/ -}}
+{{- return replace . "-" " " -}}

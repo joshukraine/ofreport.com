@@ -5,7 +5,7 @@ author: Kelsie Steele
 description: As Mondays come around each week, we begin preparing for English Club and ABS. Sometimes it’s not without an inward sigh, especially considering other all-consuming to-do’s that have to be set aside. And then Tuesday night rolls around and we come home blessed, encouraged, and excited.
 tags:
 - abs
-- bible study
+- bible-study
 - ministry
 slug: 2009-01-28-how-it-went-last-night
 ---

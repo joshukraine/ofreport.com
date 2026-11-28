@@ -4,7 +4,7 @@ date: '2008-12-23'
 author: Kelsie Steele
 description: '“Did you notice that Roman brought a Bible with him this time?”'
 tags:
-- bible study
+- bible-study
 - ministry
 slug: 2008-12-23-in-him-was-life
 ---

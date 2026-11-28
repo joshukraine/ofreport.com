@@ -59,7 +59,7 @@ hugo new content blog/YYYY-MM-DD-slug-title.md
 - Blog articles live in `content/blog/` with YAML frontmatter
 - Static pages (`family.md`, `ministry.md`, etc.) live in `content/` root
 - Data files (`archives.json`) in `data/`. Each newsletter entry has `title`, `issue`, and `file`, plus an optional `date` (`YYYY-MM-DD`, the same as the matching post's date). Production hides an entry until its date, so an issue merged early releases its PDF and post together; dev and deploy previews show everything.
-- Tag taxonomy is the only taxonomy (`[taxonomies] tag = "tags"`)
+- Tag taxonomy is the only taxonomy (`[taxonomies] tag = "tags"`). Multi-word tags are hyphenated in front matter (`bible-first`), never spaced; `partials/tag-label.html` turns hyphens into spaces wherever a tag is displayed.
 
 ### Article Frontmatter Schema
 
@@ -73,6 +73,7 @@ description: >-
 tags:
   - newsletter
   - ministry
+  - bible-first
 cover: "https://res.cloudinary.com/dnkvsijzu/..."
 caption: "Photo caption text"
 pdf: "OFR-Jul-Aug-2025.pdf"

@@ -5,9 +5,9 @@ author: Kelsie Steele
 description: We had a great turn out for English Club and Audio Bible Study (ABS) last night! Thanks to everyone for the prayers that are going up for this ministry!
 tags:
 - abs
-- bible study
-- bible first
-- english club
+- bible-study
+- bible-first
+- english-club
 - ministry
 - photos
 slug: 2009-02-04-snapshots-from-abs

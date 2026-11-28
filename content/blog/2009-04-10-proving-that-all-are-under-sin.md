@@ -5,7 +5,7 @@ author: Joshua Steele
 description: In the first three chapters of the book of Romans, Paul provides us with irrefutable evidence that all men are indeed under sin. A firm grasp of this concept is foundational in understanding the Gospel. Contrary to what is commonly taught, Paul does not point to a birth defect as the basis for the sinner’s blame. Rather, he points out that God judges men who hold truth in unrighteousness. (Rom. 1:18)
 tags:
 - abs
-- bible study
+- bible-study
 - ministry
 - theology
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573570465/OFReport/2009-04-21-new-ofr-posted/all-under-sin-web-12-6_wgwuaj.jpg

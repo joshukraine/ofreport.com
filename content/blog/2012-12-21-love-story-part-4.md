@@ -4,7 +4,7 @@ date: '2012-12-21'
 author: Joshua Steele
 description: After only three weeks, Danny surprised me by stating that he felt this was of the Lord and that we should tell Kelsie about it. “How would you like to tell her?” he asked.
 tags:
-- love story
+- love-story
 slug: 2012-12-21-love-story-part-4
 ---
 

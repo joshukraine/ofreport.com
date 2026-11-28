@@ -5,8 +5,8 @@ author: Kelsie Steele
 description: A few photos from ABS...
 tags:
 - abs
-- bible study
-- english club
+- bible-study
+- english-club
 - ministry
 - photos
 slug: 2009-03-26-snapshots-from-tuesday-night

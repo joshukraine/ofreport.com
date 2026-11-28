@@ -4,8 +4,8 @@ date: '2013-06-08'
 author: Joshua Steele
 description: Noah lived in an era of wickedness so terrible that it caused God to regret His creation of the human race. Yet in the midst of this universal debauchery, Noah was found to be righteous.
 tags:
-- bible first
-- seven pillars
+- bible-first
+- seven-pillars
 slug: 2013-06-08-pillars-genesis-part-3-noah
 ---
 

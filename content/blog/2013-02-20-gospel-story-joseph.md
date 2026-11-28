@@ -4,7 +4,7 @@ date: '2013-02-20'
 author: Joshua Steele
 description: Joseph is the final hero of faith set forth in the book of Genesis. Though his life represents one of the most compelling illustrations of godly character found anywhere in Scripture, his story contains a deeper lesson, far more valuable than recommendations of devout living.
 tags:
-- bible first
+- bible-first
 - theology
 cover: https://res.cloudinary.com/dnkvsijzu/image/upload/v1573561310/OFReport/2013-02-20-gospel-story-joseph/joseph_meets_his_brothers-12-6_c03qe5.jpg
 caption: Joseph meets his brothers in Egypt.

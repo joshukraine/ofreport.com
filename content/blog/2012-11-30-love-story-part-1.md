@@ -4,7 +4,7 @@ date: '2012-11-30'
 author: Joshua Steele
 description: About three years ago, in response to requests from various people, Kelsie and I endeavored to publish our courtship story here on our blog.
 tags:
-- love story
+- love-story
 slug: 2012-11-30-love-story-part-1
 ---
 

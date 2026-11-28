@@ -34,6 +34,14 @@ Each entry records one deviation or decision:
 
 ## Entries
 
+### 2026-11-28 — `docs/prd/03-site-structure.md`, `docs/prd/06-content-migration.md`
+
+**What changed:** Every multi-word tag is now hyphenated in front matter (`bible first` → `bible-first`), not just `good-and-evil`. Templates display tags with spaces through `partials/tag-label.html`.
+
+**Why:** Tags were spelled two ways (seven spaced, two hyphenated). The PRD only consolidated `good and evil`. Hyphenating all of them gives one convention and matches the ETO blog. Tag URLs are unchanged, because Hugo already slugified spaces to hyphens. Displaying with spaces keeps how the seven renamed tags look on the page, and changes `Good-and-Evil` to `Good and Evil`.
+
+**Category:** Pivot
+
 ### 2026-11-16 — `layouts/_default/baseof.html`, `layouts/partials/scripts.html`, `assets/js/main.js`
 
 **What changed:** Alpine.js is now bundled through Hugo's `js.Build` (minified, fingerprinted, SRI-verified) instead of loaded from the floating `cdn.jsdelivr.net/npm/alpinejs@3` tag. `01-architecture.md` previously allowed either and showed the CDN tag; it and `04-templates.md` now document the bundle.
