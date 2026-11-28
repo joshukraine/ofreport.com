@@ -58,7 +58,7 @@ hugo new content blog/YYYY-MM-DD-slug-title.md
 
 - Blog articles live in `content/blog/` with YAML frontmatter
 - Static pages (`family.md`, `ministry.md`, etc.) live in `content/` root
-- Data files (`archives.json`) in `data/`
+- Data files (`archives.json`) in `data/`. Each newsletter entry has `title`, `issue`, and `file`, plus an optional `date` (`YYYY-MM-DD`, the same as the matching post's date). Production hides an entry until its date, so an issue merged early releases its PDF and post together; dev and deploy previews show everything.
 - Tag taxonomy is the only taxonomy (`[taxonomies] tag = "tags"`)
 
 ### Article Frontmatter Schema
