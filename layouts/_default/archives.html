@@ -12,8 +12,28 @@
          site's Object.keys(archives).reverse()).
 
          Each year is a two-column row: the year label on the left, its issues on
-         the right, with a divider between years (none after the last). */}}
-    {{ $archives := hugo.Data.archives }}
+         the right, with a divider between years (none after the last).
+
+         Date gating: an entry with an optional "date" (the matching post's
+         frontmatter date) stays hidden in production until the build time
+         reaches it — the same rule Hugo applies to future-dated posts — so a
+         newsletter merged early releases its PDF and post in the same build.
+         Non-production builds (dev server, deploy previews) show every entry,
+         matching their --buildFuture post behaviour. A year left with no
+         visible entries gets no heading. */}}
+    {{ $showFuture := not hugo.IsProduction }}
+    {{ $archives := dict }}
+    {{ range $year, $entries := hugo.Data.archives }}
+      {{ $visible := slice }}
+      {{ range $entries }}
+        {{ if or $showFuture (not .date) (not ((time.AsTime .date).After now)) }}
+          {{ $visible = $visible | append . }}
+        {{ end }}
+      {{ end }}
+      {{ with $visible }}
+        {{ $archives = merge $archives (dict $year .) }}
+      {{ end }}
+    {{ end }}
     {{ $years := slice }}
     {{ range $year, $_ := $archives }}
       {{ $years = $years | append $year }}
