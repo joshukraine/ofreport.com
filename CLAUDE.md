@@ -129,6 +129,17 @@ All images are on Cloudinary — no local image processing. The `partials/cloudi
 | `button`  | `{{</* button href="..." text="..." */>}}` — CTA link; `outline=true` for the secondary variant, `external=true` for a new tab, `align="left"` to opt out of centering (centered by default) |
 | `svg`     | `{{</* svg name="logo-name" */>}}` — inline SVG from `assets/img/` |
 
+## New Post Images
+
+Upload a post's photos with `scripts/upload-blog-images.rb`, not the Cloudinary console. Console uploads add a random suffix to every public ID (`IMG_4322_ke0gf4`); the script uses IDs you choose, so the post can be written before the upload.
+
+1. List the photos in `scripts/blog-images/<post-slug>.tsv`, one per line, tab-separated: `image`, a public ID under `OFReport/<post-slug>/` with a descriptive name, and the source (a local file or a URL).
+2. Upload: `op run --env-file <secrets file> -- ruby scripts/upload-blog-images.rb --manifest scripts/blog-images/<post-slug>.tsv`. Re-runs are safe; existing IDs are skipped.
+3. Verify: the same command with `--verify` (no credentials needed). Every ID must deliver.
+4. Reference the IDs in the post (`cover`, `figure src=`) and commit the manifest with it.
+
+Credentials are `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET`, supplied from 1Password by `op run`; the key needs the Master Admin role. If a post's slug changes after upload, `scripts/cloudinary_rename_folder.rb OLD_SLUG NEW_SLUG [--apply]` renames its folder and rewrites the references. Update the post's manifest to the new IDs by hand.
+
 ## Tailwind Plus Workflow
 
 The developer has a Tailwind Plus subscription. Licensed snippets go in `docs/tailwind_plus/` (gitignored) as design references. Read snippets for design patterns and Tailwind class usage, then build Hugo templates using those patterns — never copy verbatim.
