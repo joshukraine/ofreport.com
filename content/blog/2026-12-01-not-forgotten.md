@@ -1,6 +1,6 @@
 ---
 title: "Not Forgotten"
-date: "2026-12-02"
+date: "2026-12-01"
 author: "Joshua Steele"
 description: >-
   In the far reaches of southern Ukraine, the fields hold death. Long roads stretch for seemingly endless miles across the flat expanse, weaving through fields strewn with deadly russian mines. Many of these roads were once smooth, modern asphalt, but columns of tanks and armored vehicles have long since torn them down to their rocky foundations.
@@ -12,10 +12,10 @@ tags:
   - bible-first
   - ukraine
   - family
-cover: "https://res.cloudinary.com/dnkvsijzu/image/upload/v1795533990/OFReport/2026-12-02-not-forgotten/ofr-nov-dec-cover_gybevu"
+cover: "https://res.cloudinary.com/dnkvsijzu/image/upload/v1795533990/OFReport/2026-12-01-not-forgotten/ofr-nov-dec-cover_gybevu"
 caption: "UGO 2026, our biggest project yet, took our team deeper into the de-occupied south of Ukraine. The need is dire, but the open doors for the Gospel are many. We’d like to share with you what God did and how you can keep praying."
 pdf: "OFR-Nov-Dec-2026.pdf"
-slug: "2026-12-02-not-forgotten"
+slug: "2026-12-01-not-forgotten"
 draft: false
 ---
 
@@ -26,7 +26,7 @@ In the far reaches of southern Ukraine, the fields hold death. Long roads stretc
 
 Despite the danger, there are times when we leave the roads altogether. Locals know safe paths across the fields that can cut hours off an already arduous journey as we thread our way from one village to the next. At each stop, people are waiting eagerly for aid, living one day at a time, often in desperate poverty.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4322_ke0gf4" caption="One of the region’s many “field roads.” They’re often smoother than the asphalt, until it rains. Then they turn to mud and are barely passable." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4322_ke0gf4" caption="One of the region’s many “field roads.” They’re often smoother than the asphalt, until it rains. Then they turn to mud and are barely passable." >}}
 
 One village in particular stayed with me from this project. It was very small, and we found only two families there. On the way in, we were crossing one of the field roads after recent rains, and the van very nearly bogged down. The back wheels started spinning, and just to my left, mere inches away, stood one of the dreaded red-and-white wooden stakes that mark the edge of a known minefield.
 
@@ -34,7 +34,7 @@ Somehow, with Nathan and Oleksandr pushing and me at the wheel rocking the van b
 
 The scene that day reminded me of the circuit-riding preachers of frontier America. Our small team of three missionaries stood in the mud, addressing a little group of seven or eight people: a couple of middle-aged moms and several children.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4311_vxdq48" caption="Preaching the Gospel to a couple of families in one of the smallest and most isolated villages of our trip" >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4311_vxdq48" caption="Preaching the Gospel to a couple of families in one of the smallest and most isolated villages of our trip" >}}
 
 In the center of the group stood a small boy, maybe eight or nine years old, sick with chickenpox, his hands and forearms splotched with the bright green “zelenka” antiseptic that is commonly used here. In front of one of the houses was a makeshift fence: several small tree branches shoved into the ground and connected haphazardly with what looked like electrical tape.
 
@@ -52,23 +52,23 @@ Over the course of ten days (October 17–26), our team of three — Nathan Day,
 
 We gave out 1,093 aid boxes filled with food and staples. We distributed 1,114 copies of the _Good and Evil_ book, as well as 1,000 starter packets that help people enroll in our _Bible First_ correspondence course.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1202_sxxuj1" caption="Steele and Day kids work together to assemble 1,000 _Bible First_ starter packets for the UGO 2026 project! 💙💛💪" >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1202_sxxuj1" caption="Steele and Day kids work together to assemble 1,000 _Bible First_ starter packets for the UGO 2026 project! 💙💛💪" >}}
 
 So what actually happens during one of our village stops?
 
 In most cases the people are already waiting for us. We arrange the vehicles for the aid distribution, and then Oleksandr, our coordinator, calls everyone to order. If the weather is good, we meet outside: traffic is almost nonexistent right now, so an open street or the village square is usually the best venue. If it’s raining, we gather in the community center or school.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4325_hd1svs" caption="Joshua preaches the Gospel to a small crowd in the village of Chervonopillia." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4325_hd1svs" caption="Joshua preaches the Gospel to a small crowd in the village of Chervonopillia." >}}
 
 We always start by greeting everyone and telling a little about who we are. Americans are still something of a novelty in these villages, and the people seem to really enjoy hearing from Nathan and me about our families and why we’re in Ukraine. Then we preach the Gospel, briefly but clearly, challenging people to consider their eternal destiny and sharing the good news that Jesus has paid for our sins. When the meeting ends, people line up to receive the aid.
 
 We typically organize the distribution into stations. At the first station, people receive the aid box itself and then progress to the second, where they receive the literature, including the _Good and Evil_ book, our _Bible First_ starter packet, and various Gospel tracts and pamphlets. Finally, they progress to the third station, where they receive extras such as freshly baked bread or rice when they’re available.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1335_tncuxs" caption="After having received their aid boxes, people in the village of Veselyi Kut queue up near the van, where Nathan hands them a bundle of Bible literature." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1335_tncuxs" caption="After having received their aid boxes, people in the village of Veselyi Kut queue up near the van, where Nathan hands them a bundle of Bible literature." >}}
 
 This time we were also able to film some interviews, and we were struck by the genuine gratitude we heard from local residents. One lady in particular told us how encouraged she was to realize that people across the ocean actually care. It is so important to these villagers to know that they are not forgotten: that people far away would pool their resources, organize a team, and bring aid all the way to where they live.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1354_jzeral" caption="On behalf of herself and her village, this lady stopped to thank everyone who cared enough to organize the project and pay for the aid. [Watch her message](https://www.youtube.com/shorts/WNdx180aFnM)." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1354_jzeral" caption="On behalf of herself and her village, this lady stopped to thank everyone who cared enough to organize the project and pay for the aid. [Watch her message](https://www.youtube.com/shorts/WNdx180aFnM)." >}}
 
 We are so grateful to all of you who have faithfully lifted us up in prayer, given sacrificially toward the humanitarian aid, and followed our work as we serve Christ in the war-torn regions of Ukraine. To learn more about UGO and watch all the videos from our 2026 trip, visit [euroteamoutreach.org/ugo/2026](https://euroteamoutreach.org/ugo/2026).
 
@@ -90,13 +90,13 @@ My expository class on the book of Romans is going well. We took a break over th
 
 Please keep praying for this ministry. The workload is intense: study, preparing the lectures and slide presentations, and editing and uploading the videos. As I’ve mentioned before, my long-term goal is to adapt the content once the course is finished, so that it can become a new course on our _Bible First_ platform.
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/romans-L13-frame-0063s_xvalni" caption="Teaching Romans 5 in my ongoing Discovering Romans course" >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/romans-L13-frame-0063s_xvalni" caption="Teaching Romans 5 in my ongoing Discovering Romans course" >}}
 
 ## The Wedding
 
 I am very pleased to report that Abigail’s wedding was a huge success. Abbie and Axel were joined in marriage on August 22, and Kelsie and I could not be more proud, or more grateful for God’s hand and providence in the lives of our daughter and our new son. If you’d like to see a video of the ceremony and a few wedding photos, visit Abbie and Axel’s wedding page at [jsua.co/abbie-axel](https://jsua.co/abbie-axel).
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/ALV-103-web_pxun73" caption="Abbie and Axel tied the knot! Our family is growing! From the left: Joshua, David (front), Axel, Abigail, Kelsie, Mia (front), Rebekah, Kathryn, Hosanna." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/ALV-103-web_pxun73" caption="Abbie and Axel tied the knot! Our family is growing! From the left: Joshua, David (front), Axel, Abigail, Kelsie, Mia (front), Rebekah, Kathryn, Hosanna." >}}
 
 Thank you to everyone who has prayed for us and invested in Abbie’s life over the years. God is faithful!
 
@@ -122,32 +122,32 @@ See the wedding video and photos!
 Keep scrolling for more photos from our family and ministry!
 {{< /callout >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1602_iw5thi" caption="Nathan preaches the Gospel during our closing outreach in Zhytomyr." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1602_iw5thi" caption="Nathan preaches the Gospel during our closing outreach in Zhytomyr." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1288_gko70c" caption="Nathan retrieves a stack of aid boxes from our logistics base in Mykolaiv Oblast." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1288_gko70c" caption="Nathan retrieves a stack of aid boxes from our logistics base in Mykolaiv Oblast." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4162_cofwbk" caption="Each morning we load the trailer with aid boxes bound for Ukrainian villagers, who receive every one with open arms." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4162_cofwbk" caption="Each morning we load the trailer with aid boxes bound for Ukrainian villagers, who receive every one with open arms." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1432_tenxkr" caption="Yet another group of Ukrainian children receives their own copies of _Good and Evil_." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1432_tenxkr" caption="Yet another group of Ukrainian children receives their own copies of _Good and Evil_." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1500_y4gk1y" caption="Every Ukrainian is precious in God’s eyes, and it is our privilege to minister to them." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1500_y4gk1y" caption="Every Ukrainian is precious in God’s eyes, and it is our privilege to minister to them." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1534_gimyld" caption="At the conclusion of our meeting, everyone receives their own copy of _Good and Evil_." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1534_gimyld" caption="At the conclusion of our meeting, everyone receives their own copy of _Good and Evil_." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1538_g5kofk" caption="In one village on our route, we met the head librarian, who gladly accepted several copies for the library’s collection." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1538_g5kofk" caption="In one village on our route, we met the head librarian, who gladly accepted several copies for the library’s collection." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4335_rrptvv" caption="Ukraine’s most popular air alert map now includes live radar, allowing us to see the approximate location and heading of drones, missiles, and other aerial threats." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4335_rrptvv" caption="Ukraine’s most popular air alert map now includes live radar, allowing us to see the approximate location and heading of drones, missiles, and other aerial threats." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1575_fqx7ct" caption="It’s always a joy to minister the Gospel with the Ilchenko family: Oleksandr, his wife Alla, and their children." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1575_fqx7ct" caption="It’s always a joy to minister the Gospel with the Ilchenko family: Oleksandr, his wife Alla, and their children." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4387_tjw1fm" caption="On the final day of UGO 2026, we preached the Gospel to more than 400 people in Zhytomyr." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4387_tjw1fm" caption="On the final day of UGO 2026, we preached the Gospel to more than 400 people in Zhytomyr." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_4456_uyj8et" caption="In Zhytomyr, we visited a government center that serves refugees from occupied Mariupol. We interviewed several of them and heard their stories of evacuation and hardship." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_4456_uyj8et" caption="In Zhytomyr, we visited a government center that serves refugees from occupied Mariupol. We interviewed several of them and heard their stories of evacuation and hardship." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1661_vhxh8h" caption="At long last, Daddy is back from the UGO project!" >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1661_vhxh8h" caption="At long last, Daddy is back from the UGO project!" >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1089_ozvkei" caption="In early October, Rebekah and I ran in a race in Ivano-Frankivsk. I ran the half marathon (21.1 km), and Rebekah ran the 5K!" >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1089_ozvkei" caption="In early October, Rebekah and I ran in a race in Ivano-Frankivsk. I ran the half marathon (21.1 km), and Rebekah ran the 5K!" >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/IMG_1746_d5kbud" caption="Shortly after UGO, our two families, the Steeles and the Days, earned American Red Cross CPR and first aid certification under veteran instructor Greg White." >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/IMG_1746_d5kbud" caption="Shortly after UGO, our two families, the Steeles and the Days, earned American Red Cross CPR and first aid certification under veteran instructor Greg White." >}}
 
-{{< figure src="OFReport/2026-12-02-not-forgotten/church-music-team_d8ia0s" caption="We are so blessed to serve with this amazing team of musicians at our church in Lviv!" >}}
+{{< figure src="OFReport/2026-12-01-not-forgotten/church-music-team_d8ia0s" caption="We are so blessed to serve with this amazing team of musicians at our church in Lviv!" >}}
