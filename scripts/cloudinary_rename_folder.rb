@@ -13,9 +13,9 @@
 #   CLOUDINARY_API_KEY=... CLOUDINARY_API_SECRET=... \
 #     ruby scripts/cloudinary_rename_folder.rb OLD_SLUG NEW_SLUG [--apply]
 #
-# With 1Password (references live in ~/.secrets/secrets.env), the secret is
+# With 1Password (op:// references in an env file outside the repo), the secret is
 # injected only into this one process:
-#   op run --env-file ~/.secrets/secrets.env -- \
+#   op run --env-file <secrets file> -- \
 #     ruby scripts/cloudinary_rename_folder.rb 2026-12-02-not-forgotten 2026-12-01-not-forgotten --apply
 
 require "digest"
