@@ -1,6 +1,6 @@
 ---
 title: "Not Forgotten"
-date: "2026-12-02"
+date: "2026-12-01"
 author: "Joshua Steele"
 description: >-
   In the far reaches of southern Ukraine, the fields hold death. Long roads stretch for seemingly endless miles across the flat expanse, weaving through fields strewn with deadly russian mines. Many of these roads were once smooth, modern asphalt, but columns of tanks and armored vehicles have long since torn them down to their rocky foundations.
@@ -15,7 +15,7 @@ tags:
 cover: "https://res.cloudinary.com/dnkvsijzu/image/upload/v1795533990/OFReport/2026-12-02-not-forgotten/ofr-nov-dec-cover_gybevu"
 caption: "UGO 2026, our biggest project yet, took our team deeper into the de-occupied south of Ukraine. The need is dire, but the open doors for the Gospel are many. We’d like to share with you what God did and how you can keep praying."
 pdf: "OFR-Nov-Dec-2026.pdf"
-slug: "2026-12-02-not-forgotten"
+slug: "2026-12-01-not-forgotten"
 draft: false
 ---
 
