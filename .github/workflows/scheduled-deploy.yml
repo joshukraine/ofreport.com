@@ -2,13 +2,20 @@ name: Scheduled Deploy
 
 # The site is static, so future-dated posts (and their date-gated archive
 # entries) only appear when a production build runs on or after their date.
-# This triggers a Netlify production build of main once a day so they publish
-# on schedule without anyone deploying by hand. Undated (date-only) frontmatter
-# is midnight UTC, so a 05:00 UTC run (07:00 Kyiv) includes anything dated today.
+# This triggers a Netlify production build of main so they publish on schedule
+# without anyone deploying by hand. Undated (date-only) frontmatter is midnight
+# UTC, so any run on or after 00:00 UTC includes anything dated today.
+#
+# It runs every 4 hours, not once a day, because GitHub's scheduled events are
+# best effort: under load they start hours late or not at all, and top-of-hour
+# slots are the most congested (a 05:00 UTC daily run has started 9-11 hours
+# late). Several runs at an uncommon minute mean one late or dropped run delays
+# a post by hours, not a day. Builds are idempotent and take ~16s, so six a day
+# stays well inside the free plan's build minutes.
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "23 */4 * * *"
   workflow_dispatch:
 
 permissions: {}
