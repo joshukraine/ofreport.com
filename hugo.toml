@@ -192,8 +192,8 @@ enableRobotsTXT = true
   [menus.footer_col3.params]
     external = true
 [[menus.footer_col3]]
-  name = "CMO"
-  url = "https://cmoproject.org/"
+  name = "UGO"
+  url = "https://ugoproject.org/"
   weight = 30
   [menus.footer_col3.params]
     external = true
