@@ -7,7 +7,10 @@
   HTML (e.g. <br>); we then strip the link render hook's "(opens in a new tab)"
   sr-only announcement before plainify, so that screen-reader-only text does not
   flatten into the attribute as literal words. plainify removes the remaining
-  tags, leaving clean prose.
+  tags, leaving clean prose. htmlUnescape then decodes the typographer's
+  entities (&rsquo;, &hellip;) to real characters: plainify returns a plain
+  string here (replaceRE drops the template.HTML type), so the attribute escapes
+  it once, and any entity left in would show as literal "&rsquo;" text.
 
   Pairs with render-link.html (which injects the announcement) and is used
   anywhere a caption is reused as a plain attribute value.
@@ -16,4 +19,4 @@
 */ -}}
 {{- $html := . | markdownify -}}
 {{- $html = replaceRE `<span class="sr-only"> \(opens in a new tab\)</span>` "" $html -}}
-{{- $html | plainify | chomp -}}
+{{- $html | plainify | htmlUnescape | chomp -}}
