@@ -1,0 +1,90 @@
+name: Scheduled Publish
+
+# The site is static, so a future-dated post appears only when a production
+# build runs on or after its date. Every four hours this looks for a post that
+# is due but not yet live (scripts/posts-due.sh: not a draft, dated on or
+# before today UTC, missing from the production sitemap) and, only if there is
+# one, triggers a Netlify production build of main. Otherwise nothing builds.
+#
+# Newsletter PDFs in data/archives.json are date-gated too, but their `date`
+# always matches their post's, so the build that publishes the post releases
+# the PDF with it. An archive entry with no post on its date would not trigger
+# a build on its own.
+#
+# GitHub's scheduled runs are best effort: they can start hours late or be
+# dropped, and top-of-hour slots are the busiest. Hence the off-peak minute,
+# several runs a day, and a gate that checks the live site instead of the
+# calendar: each post builds once (later runs find it live), and a missed run
+# is caught up by the next one. If a build fails, the next run tries again.
+#
+# Date-only front matter is midnight UTC. The 00:23, 04:23, 08:23 and 12:23
+# UTC runs all come before MailChimp's ofreport.com RSS campaign reads the feed
+# (9:00 Central: 15:00 UTC in winter, 14:00 in summer).
+#
+# On only while a post is waiting. Between scheduled posts this workflow is
+# turned off in GitHub (not in this file: `gh workflow list --all` shows the
+# state), so it makes no runs at all. arm-scheduled-publish.yml turns it on
+# when a push to main leaves a non-draft post dated after today. A run that
+# finds nothing due and nothing scheduled (posts-due.sh --scheduled) turns it
+# off again. A run that triggers a build, fails, or can't read the sitemap
+# leaves it on, so the next run checks again.
+#
+# Manual run (enable first; GitHub won't dispatch a turned-off workflow):
+#   gh workflow enable "Scheduled Publish" && gh workflow run "Scheduled Publish"
+# Same check as a scheduled run; safe at any time. If nothing is due or
+# scheduled, the run turns the schedule back off.
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write # enable/disable this workflow
+  contents: read
+
+jobs:
+  publish:
+    name: Build if a post is due
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Find posts due
+        id: due
+        run: |
+          if posts=$(scripts/posts-due.sh); then
+            echo "Due and not yet live: $posts"
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          else
+            status=$?
+            [ "$status" -eq 1 ] || exit "$status"
+            echo "No post due; nothing to build."
+          fi
+
+      - name: POST to Netlify build hook
+        if: steps.due.outputs.build == 'true'
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$NETLIFY_BUILD_HOOK" ]; then
+            echo "::error::NETLIFY_BUILD_HOOK secret is not set"
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST -d '{}' \
+            "${NETLIFY_BUILD_HOOK}?trigger_title=Scheduled+publish+%28GitHub+Actions%29"
+
+      - name: Turn the schedule off if nothing is scheduled
+        if: steps.due.outputs.build != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if posts=$(scripts/posts-due.sh --scheduled); then
+            echo "Still scheduled, leaving the schedule on: $posts"
+          else
+            status=$?
+            [ "$status" -eq 1 ] || exit "$status"
+            echo "Nothing due or scheduled; turning the schedule off."
+            gh workflow disable scheduled-publish.yml
+          fi
