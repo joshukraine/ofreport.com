@@ -68,7 +68,7 @@ Photos live in Cloudinary under `OFReport/<post-slug>/`. Upload them with the sc
 3. **Verify:** the same command with `--verify` added (no credentials or `op run` needed). Every ID must deliver.
 4. **Commit the manifest with the post**, as the record of where each photo came from.
 
-**Credentials.** The upload key is a Master Admin key in 1Password (lower roles can't upload). The secrets file lives outside the repo and holds only 1Password references, which `op run` resolves for that one command:
+**Credentials.** The upload key is a Master Admin key in the 1Password item **Cloudinary (Personal)** (lower roles can't upload). Don't confuse it with the ETO account's Cloudinary item, which points at a different cloud. The secrets file lives outside the repo and holds only 1Password references, which `op run` resolves for that one command:
 
 ```bash
 CLOUDINARY_API_KEY=op://<vault>/<item>/<field>
@@ -117,9 +117,10 @@ Watch the videos from our trip!
 A newsletter edition is a post plus its PDF. Do these before merging, so the PDF is online by the time the post goes live.
 
 1. **Export a web PDF** from Affinity (about 2 MB rather than 9 MB for print). Check that its QR codes still scan.
-2. **Upload that one file** to the `content.ofreport.com` S3 bucket with the `personal` AWS profile, from the bucket's local mirror:
+2. **Upload that one file** to the `content.ofreport.com` S3 bucket with the `personal` AWS profile, from the bucket's local mirror at `~/Sites/content.ofreport.com` (the PDF goes in its `ofr/` folder first):
 
    ```bash
+   cd ~/Sites/content.ofreport.com
    aws s3 cp ofr/OFR-Mar-Apr-2027.pdf s3://content.ofreport.com/ofr/ --profile personal --acl public-read
    ```
 
