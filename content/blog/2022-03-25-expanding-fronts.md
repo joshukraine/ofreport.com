@@ -26,7 +26,7 @@ days ahead!
 - [Zac & Kim Shepperson (josiahventure.com)](https://www.josiahventure.com/people-and-places/slovakia/3755)
 - [HARP (harprescue.org)](https://www.harprescue.org/)
 
-<div id="buzzsprout-player-10319482"></div><script src="https://www.buzzsprout.com/1953515/10319482-expanding-fronts.js?container_id=buzzsprout-player-10319482&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 10319482 >}}
 
 {{< callout >}}
 Keep scrolling for more photos from our life in Slovakia!

@@ -22,7 +22,7 @@ Thank you so much for listening to our podcast! Please
 with your friends, and pray for our family as we continue ministering to
 Ukrainians in Eastern Europe.
 
-<div id="buzzsprout-player-11803903"></div><script src="https://www.buzzsprout.com/1953515/11803903-the-yellow-van-rides-again.js?container_id=buzzsprout-player-11803903&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 11803903 >}}
 
 ## How You Can Pray
 

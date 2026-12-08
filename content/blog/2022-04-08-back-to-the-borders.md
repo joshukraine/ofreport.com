@@ -25,7 +25,7 @@ Thank you so much for listening to our podcast! Please share this episode with
 your friends and pray for our family as we minister to Ukrainians in Eastern
 Europe.
 
-<div id="buzzsprout-player-10408239"></div><script src="https://www.buzzsprout.com/1953515/10408239-back-to-the-borders.js?container_id=buzzsprout-player-10408239&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 10408239 >}}
 
 ## How You Can Pray
 

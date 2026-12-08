@@ -18,4 +18,4 @@ woke up to air raid sirens in Lviv. Please listen to the audio clip below for
 our latest update. As always, we greatly appreciate your concern and prayers for
 our family and for Ukraine during this time.
 
-<div id="buzzsprout-player-10223801"></div><script src="https://www.buzzsprout.com/1953515/10223801-sirens-and-shelters.js?container_id=buzzsprout-player-10223801&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 10223801 >}}
