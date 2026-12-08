@@ -18,6 +18,8 @@
 */ -}}
 {{- $show := hugo.Data.podcast.show -}}
 {{- $base := site.Params.podcastBase -}}
+{{- /* "hidden": true keeps an episode out of the feed (its MP3 stays on S3). */ -}}
+{{- $episodes := where hugo.Data.podcast.episodes "hidden" "!=" true -}}
 {{- $rfc := "Mon, 02 Jan 2006 15:04:05 -0700" -}}
 {{- $self := (.OutputFormats.Get "podcastrss").Permalink -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
@@ -31,7 +33,7 @@
     {{- with site.Copyright }}
     <copyright>{{ . | transform.XMLEscape | safeHTML }}</copyright>
     {{- end }}
-    {{- with index hugo.Data.podcast.episodes 0 }}
+    {{- with index $episodes 0 }}
     <lastBuildDate>{{ (time.AsTime .date).Format $rfc | safeHTML }}</lastBuildDate>
     {{- end }}
     <generator>Hugo</generator>
@@ -55,9 +57,16 @@
       <itunes:category text="{{ . | transform.XMLEscape | safeHTML }}" />
       {{- end }}
     </itunes:category>
-    {{- range hugo.Data.podcast.episodes }}
+    {{- range $episodes }}
+    {{- /* The episode's blog post (its "visit website" link in apps); the
+           podcast page for the one episode without a post. */}}
+    {{- $link := $.Permalink }}
+    {{- with .post }}
+      {{- with site.GetPage . }}{{ $link = .Permalink }}{{ else }}{{ errorf "podcast feed: no page at post %q" . }}{{ end }}
+    {{- end }}
     <item>
       <title>{{ .title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ $link }}</link>
       <itunes:title>{{ .title | transform.XMLEscape | safeHTML }}</itunes:title>
       <description>{{ printf "<![CDATA[%s]]>" .notes | safeHTML }}</description>
       <content:encoded>{{ printf "<![CDATA[%s]]>" .notes | safeHTML }}</content:encoded>
