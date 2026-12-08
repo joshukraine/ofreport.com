@@ -27,7 +27,7 @@ Thank you so much for listening to our podcast! Please
 with your friends, and pray for our family as we continue ministering to
 Ukrainians in Eastern Europe.
 
-<div id="buzzsprout-player-11484125"></div><script src="https://www.buzzsprout.com/1953515/11484125-voices-from-ukraine-yura-petriv.js?container_id=buzzsprout-player-11484125&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 11484125 >}}
 
 {{< figure src="OFReport/2022-10-12-voices-from-ukraine-yura-petriv/lviv-in-darkness_b7ktme" caption="Lviv in darkness after Russian missiles damage critical infrastructure on October 10, 2022." >}}
 

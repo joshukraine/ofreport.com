@@ -38,7 +38,7 @@ beyond that I am confident that God holds us safely in His hands. Our hope is to
 be an encouragement to the Ukrainians here and to keep moving forward with our
 work.
 
-<div id="buzzsprout-player-10223750"></div><script src="https://www.buzzsprout.com/1953515/10223750-are-we-safe.js?container_id=buzzsprout-player-10223750&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 10223750 >}}
 
 ## Reference
 

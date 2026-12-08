@@ -24,7 +24,7 @@ Thank you so much for listening to our podcast! Please
 with your friends, and pray for our family as we continue ministering to
 Ukrainians in Eastern Europe.
 
-<div id="buzzsprout-player-11004806"></div><script src="https://www.buzzsprout.com/1953515/11004806-russia-and-geopolitics.js?container_id=buzzsprout-player-11004806&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 11004806 >}}
 
 {{< figure src="OFReport/2022-07-21-russia-and-geopolitics/thehordelands2-01_kwpubx" caption="The Eurasian Hordelands map from [_The Accidental Superpower_](https://zeihan.com/purchase-the-accidental-superpower/) by Peter Zeihan" >}}
 

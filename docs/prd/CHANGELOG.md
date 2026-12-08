@@ -34,6 +34,14 @@ Each entry records one deviation or decision:
 
 ## Entries
 
+### 2026-12-08 — `docs/prd/06-content-migration.md`, `docs/prd/ROADMAP.md`
+
+**What changed:** The podcast is self-hosted: episode MP3s live on S3/CloudFront, `/podcast/` lists them from `data/podcast.json` instead of the Buzzsprout embed, `/podcast/feed.xml` is a new podcast feed, and the 23 posts' raw Buzzsprout `<div><script>` players became a `podcast-episode` shortcode reading the same data.
+
+**Why:** The podcast ended in 2023 and Buzzsprout cost $5/month only to keep it listed. Buzzsprout's feed 301-redirects to `/podcast/feed.xml` (episode GUIDs kept), so subscribers and the Apple Podcasts listing follow. The migration's "kept raw" Buzzsprout row and the ROADMAP's "Podcast page with Buzzsprout embed" no longer describe the site.
+
+**Category:** Pivot
+
 ### 2026-11-28 — `docs/prd/03-site-structure.md`, `docs/prd/06-content-migration.md`
 
 **What changed:** Every multi-word tag is now hyphenated in front matter (`bible first` → `bible-first`), not just `good-and-evil`. Templates display tags with spaces through `partials/tag-label.html`.

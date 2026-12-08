@@ -20,7 +20,7 @@ faithful. It’s been a few days since we posted news of our progress, so in thi
 not only about what has transpired, but about our current position in Slovakia
 and our plans the future. Thanks for listening!
 
-<div id="buzzsprout-player-10223818"></div><script src="https://www.buzzsprout.com/1953515/10223818-our-journey.js?container_id=buzzsprout-player-10223818&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 10223818 >}}
 
 {{< callout >}}
 Keep scrolling for more photos from our journey to Slovakia!

@@ -76,7 +76,7 @@ After the `<article-*>` conversion, the migration script normalizes the pervasiv
 | WordPress `<a href="full"><img src="thumb"></a>` (+ caption line) | → `{{< figure >}}` | Full-size `<a href>` is the source; a caption on the immediately-following line is absorbed, otherwise the img `alt` becomes the caption. |
 | `<nuxt-link to="/path/">text</nuxt-link>` | → markdown `[text](/path/)` | `to=` is Vue-only; targets resolve under Hugo's URL structure. |
 | YouTube / Vimeo `<iframe>` | → `{{< youtube ID >}}` / `{{< vimeo ID >}}` | Responsive. The Nuxt `<div class="videoWrapper">` wrapper is unwrapped. |
-| Buzzsprout `<div id><script>` podcast player | **kept raw** | Needs the div + script together; works under `unsafe=true`. |
+| Buzzsprout `<div id><script>` podcast player | **kept raw** (later → `{{< podcast-episode ID >}}`) | Needs the div + script together; works under `unsafe=true`. Replaced in Dec 2026 when the podcast moved off Buzzsprout — see CHANGELOG 2026-12-08. |
 | Instagram `<blockquote><script>` embed | **kept raw** | Self-contained embed. |
 | Self-hosted `<video>`/`<audio>`/`<source>` | **kept raw** | HTML5 players (CloudFront media). |
 | `<strong>` | **kept raw** | Already renders bold; some sit inside `<p>` blocks where `**` would render as literal asterisks. |

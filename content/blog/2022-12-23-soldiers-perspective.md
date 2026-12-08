@@ -23,7 +23,7 @@ Thank you so much for listening to our podcast! Please
 with your friends, and pray for our family as we continue ministering to
 Ukrainians in Eastern Europe.
 
-<div id="buzzsprout-player-11924560"></div><script src="https://www.buzzsprout.com/1953515/11924560-a-soldier-s-perspective.js?container_id=buzzsprout-player-11924560&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 11924560 >}}
 
 ## How You Can Pray
 

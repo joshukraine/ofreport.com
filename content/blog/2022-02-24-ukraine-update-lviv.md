@@ -18,6 +18,6 @@ we’d like to provide you with a brief update on our situation here. Please
 listen to the audio clip below to learn more. As always, we greatly appreciate
 your concern and prayers for our family and for Ukraine during this time.
 
-<div id="buzzsprout-player-10223782"></div><script src="https://www.buzzsprout.com/1953515/10223782-invasion.js?container_id=buzzsprout-player-10223782&player=small" type="text/javascript" charset="utf-8"></script>
+{{< podcast-episode 10223782 >}}
 
 {{< figure src="OFReport/2022-02-24-ukraine-update-lviv/strike-map_dopwz0" caption="Map of Russian missile strike locations across Ukraine as of midday, February 24." >}}

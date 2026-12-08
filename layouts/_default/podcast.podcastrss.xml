@@ -1,0 +1,75 @@
+{{- /*
+  Podcast RSS feed for the archived Journey to Ukraine episodes
+  (/podcast/feed.xml), rendered from data/podcast.json.
+
+  Buzzsprout's feed 301-redirects here, so Apple Podcasts and existing
+  subscribers follow it. What keeps that move seamless:
+    - podcast:guid (the show) and each episode's <guid> are Buzzsprout's,
+      unchanged, so apps match episodes they already have instead of
+      re-listing them as new.
+    - Enclosure lengths are the real file sizes, measured at download. JSON
+      numbers load as float64, which print in e-notation once this large, so
+      length is cast with int.
+    - itunes:new-feed-url names this feed as the show's home, as Apple
+      recommends alongside the 301.
+    - podcast:locked stays "yes", as Buzzsprout had it, so other hosts can't
+      import the show.
+  pubDate keeps each episode's original timestamp and offset.
+*/ -}}
+{{- $show := hugo.Data.podcast.show -}}
+{{- $base := site.Params.podcastBase -}}
+{{- $rfc := "Mon, 02 Jan 2006 15:04:05 -0700" -}}
+{{- $self := (.OutputFormats.Get "podcastrss").Permalink -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ $show.title | transform.XMLEscape | safeHTML }}</title>
+    <link>{{ .Permalink }}</link>
+    <atom:link href="{{ $self }}" rel="self" type="application/rss+xml" />
+    <description>{{ $show.description | transform.XMLEscape | safeHTML }}</description>
+    <language>{{ $show.language }}</language>
+    {{- with site.Copyright }}
+    <copyright>{{ . | transform.XMLEscape | safeHTML }}</copyright>
+    {{- end }}
+    {{- with index hugo.Data.podcast.episodes 0 }}
+    <lastBuildDate>{{ (time.AsTime .date).Format $rfc | safeHTML }}</lastBuildDate>
+    {{- end }}
+    <generator>Hugo</generator>
+    <itunes:new-feed-url>{{ $self }}</itunes:new-feed-url>
+    <podcast:locked>yes</podcast:locked>
+    <podcast:guid>{{ $show.guid }}</podcast:guid>
+    <itunes:author>{{ $show.author | transform.XMLEscape | safeHTML }}</itunes:author>
+    <itunes:owner>
+      <itunes:name>{{ $show.author | transform.XMLEscape | safeHTML }}</itunes:name>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="{{ $base }}{{ $show.image }}" />
+    <image>
+      <url>{{ $base }}{{ $show.image }}</url>
+      <title>{{ $show.title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ .Permalink }}</link>
+    </image>
+    <itunes:category text="{{ $show.category | transform.XMLEscape | safeHTML }}">
+      {{- with $show.subcategory }}
+      <itunes:category text="{{ . | transform.XMLEscape | safeHTML }}" />
+      {{- end }}
+    </itunes:category>
+    {{- range hugo.Data.podcast.episodes }}
+    <item>
+      <title>{{ .title | transform.XMLEscape | safeHTML }}</title>
+      <itunes:title>{{ .title | transform.XMLEscape | safeHTML }}</itunes:title>
+      <description>{{ printf "<![CDATA[%s]]>" .notes | safeHTML }}</description>
+      <content:encoded>{{ printf "<![CDATA[%s]]>" .notes | safeHTML }}</content:encoded>
+      <itunes:summary>{{ .summary | transform.XMLEscape | safeHTML }}</itunes:summary>
+      <enclosure url="{{ $base }}{{ .file }}" length="{{ int .length }}" type="audio/mpeg" />
+      <guid isPermaLink="false">{{ .guid }}</guid>
+      <pubDate>{{ (time.AsTime .date).Format $rfc | safeHTML }}</pubDate>
+      <itunes:duration>{{ .duration }}</itunes:duration>
+      <itunes:episode>{{ .number }}</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    {{- end }}
+  </channel>
+</rss>
