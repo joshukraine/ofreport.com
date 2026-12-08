@@ -23,6 +23,15 @@ enableRobotsTXT = true
 [outputFormats.RSS]
   baseName = "feed"
 
+# Podcast feed for the archived Journey to Ukraine episodes, served at
+# /podcast/feed.xml. Its own format (not RSS) so it carries the itunes/podcast
+# namespaces and renders only on the podcast page, which opts in via `outputs`.
+# Buzzsprout's feed 301-redirects here, so this URL must not change.
+[outputFormats.podcastrss]
+  mediaType = "application/rss+xml"
+  baseName = "feed"
+  rel = "alternate"
+
 # Minification. Disable XML so the feed's <content:encoded> keeps its literal
 # <![CDATA[…]]> wrapper (the tdewolff minifier would otherwise rewrite it as
 # entity-encoded HTML). CDATA is the more robustly-interpreted form for HTML
@@ -38,6 +47,8 @@ enableRobotsTXT = true
   titleSuffix = "Joshua and Kelsie Steele — Missionaries serving Christ in Ukraine"
   cloudinaryBase = "https://res.cloudinary.com/dnkvsijzu"
   pdfBase = "https://d21yo20tm8bmc2.cloudfront.net/ofr/"
+  # Podcast MP3s and artwork (data/podcast.json file names resolve against it).
+  podcastBase = "https://d21yo20tm8bmc2.cloudfront.net/ofr/podcast/"
   # Default social/OG image (front-page hero) for pages without a cover.
   # Stored untransformed; the cloudinary-url "og" preset is applied at render.
   ogImage = "https://res.cloudinary.com/dnkvsijzu/image/upload/v1574408895/OFReport/assets/ofr-home-page-12-6_dk4tai.jpg"

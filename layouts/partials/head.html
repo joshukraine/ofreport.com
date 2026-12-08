@@ -28,3 +28,7 @@
 {{ with .OutputFormats.Get "RSS" }}
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">
 {{ end }}
+{{/* Podcast feed — only the podcast page outputs this format. */}}
+{{ with .OutputFormats.Get "podcastrss" }}
+  <link rel="alternate" type="application/rss+xml" title="Journey to Ukraine (podcast)" href="{{ .RelPermalink }}">
+{{ end }}
