@@ -19,7 +19,12 @@
             · <time datetime="{{ .date }}">{{ (time.AsTime .date).Format "January 2, 2006" }}</time>
             · {{ math.Round (div .duration 60.0) }} min
           </p>
-          <h2 class="mt-2 font-header text-2xl font-bold text-ink">{{ .title }}</h2>
+          {{/* Title links to the episode's blog post when there is one. */}}
+          {{ $post := "" }}
+          {{ with .post }}{{ $post = site.GetPage . }}{{ end }}
+          <h2 class="mt-2 font-header text-2xl font-bold text-ink">
+            {{- if $post }}<a href="{{ $post.RelPermalink }}" class="hover:text-blue-900 hover:underline">{{ .title }}</a>{{ else }}{{ .title }}{{ end -}}
+          </h2>
           <p class="mt-3 font-serif text-lg text-gray-700">{{ .summary | truncate 220 }}</p>
           <audio class="mt-4 w-full" controls preload="none" src="{{ $src }}"></audio>
           <a href="{{ $src }}" download class="mt-3 inline-block font-semibold text-blue-800 underline hover:text-blue-900 hover:no-underline">
