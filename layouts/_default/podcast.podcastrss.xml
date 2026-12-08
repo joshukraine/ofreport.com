@@ -8,6 +8,8 @@
       unchanged, so apps match episodes they already have instead of
       re-listing them as new.
     - Enclosure lengths are the real file sizes, measured at download.
+    - itunes:new-feed-url names this feed as the show's home, as Apple
+      recommends alongside the 301.
     - podcast:locked stays "yes", as Buzzsprout had it, so other hosts can't
       import the show.
   pubDate keeps each episode's original timestamp and offset.
@@ -32,6 +34,9 @@
     <lastBuildDate>{{ (time.AsTime .date).Format $rfc | safeHTML }}</lastBuildDate>
     {{- end }}
     <generator>Hugo</generator>
+    {{- with .OutputFormats.Get "podcastrss" }}
+    <itunes:new-feed-url>{{ .Permalink }}</itunes:new-feed-url>
+    {{- end }}
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>{{ $show.guid }}</podcast:guid>
     <itunes:author>{{ $show.author | transform.XMLEscape | safeHTML }}</itunes:author>
