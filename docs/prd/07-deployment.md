@@ -61,43 +61,13 @@ Thumbs.db
 
 ## Netlify Configuration (`netlify.toml`)
 
-```toml
-[build]
-  publish = "public"
-  command = "npm install && hugo --gc --minify"
+`netlify.toml` at the repo root is the source of truth for the build, so this document doesn't copy it; a copy here would go stale with every Hugo bump. It defines:
 
-[build.environment]
-  HUGO_VERSION = "0.155.2"
-  HUGO_ENV = "production"
-  NODE_VERSION = "22"
-
-[context.deploy-preview]
-  command = "npm install && hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
-
-[context.deploy-preview.environment]
-  HUGO_VERSION = "0.155.2"
-
-[context.branch-deploy]
-  command = "npm install && hugo --gc --minify -b $DEPLOY_PRIME_URL"
-
-[context.branch-deploy.environment]
-  HUGO_VERSION = "0.155.2"
-
-# Redirects for SEO continuity
-[[redirects]]
-  from = "/blog/page/1"
-  to = "/blog/"
-  status = 301
-
-# Security headers
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-XSS-Protection = "1; mode=block"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-```
+- **Build command:** `npm ci && hugo --gc --minify && npx pagefind --site public`, publishing `public/`.
+- **Pinned versions:** `HUGO_VERSION` (set in each of the three contexts: production, deploy-preview, branch-deploy) and `NODE_VERSION`. Keep `HUGO_VERSION` in step with `hugo-version` in `.github/workflows/ci.yml`.
+- **Environments:** `HUGO_ENVIRONMENT = "production"` for production and `"preview"` for deploy previews and branch deploys, so preview URLs emit `noindex,nofollow`. Deploy previews also build with `--buildFuture`.
+- **Redirects:** forced 301s from `page/1/` pagination URLs to their list roots, for SEO continuity.
+- **Security headers:** applied site-wide.
 
 ---
 
