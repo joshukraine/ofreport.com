@@ -9,9 +9,11 @@
     {{/* Episode archive from data/podcast.json (written by
          scripts/archive-podcast.rb), newest first as Buzzsprout listed them.
          Audio is served from S3/CloudFront (params.podcastBase), never the repo.
-         preload="none" keeps 25 players from fetching audio metadata on load. */}}
+         preload="none" keeps 25 players from fetching audio metadata on load.
+         An episode with "hidden": true is left out here and in the feed; its
+         MP3 stays on S3. */}}
     <ol class="mt-12 max-w-2xl divide-y divide-gray-200 border-t border-gray-200">
-      {{ range hugo.Data.podcast.episodes }}
+      {{ range where hugo.Data.podcast.episodes "hidden" "!=" true }}
         {{ $src := printf "%s%s" site.Params.podcastBase .file }}
         <li class="py-8">
           <p class="text-sm font-semibold uppercase tracking-wide text-gray-500">
