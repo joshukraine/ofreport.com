@@ -7,7 +7,9 @@
     - podcast:guid (the show) and each episode's <guid> are Buzzsprout's,
       unchanged, so apps match episodes they already have instead of
       re-listing them as new.
-    - Enclosure lengths are the real file sizes, measured at download.
+    - Enclosure lengths are the real file sizes, measured at download. JSON
+      numbers load as float64, which print in e-notation once this large, so
+      length is cast with int.
     - itunes:new-feed-url names this feed as the show's home, as Apple
       recommends alongside the 301.
     - podcast:locked stays "yes", as Buzzsprout had it, so other hosts can't
@@ -17,14 +19,13 @@
 {{- $show := hugo.Data.podcast.show -}}
 {{- $base := site.Params.podcastBase -}}
 {{- $rfc := "Mon, 02 Jan 2006 15:04:05 -0700" -}}
+{{- $self := (.OutputFormats.Get "podcastrss").Permalink -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{{ $show.title | transform.XMLEscape | safeHTML }}</title>
     <link>{{ .Permalink }}</link>
-    {{- with .OutputFormats.Get "podcastrss" }}
-    <atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />
-    {{- end }}
+    <atom:link href="{{ $self }}" rel="self" type="application/rss+xml" />
     <description>{{ $show.description | transform.XMLEscape | safeHTML }}</description>
     <language>{{ $show.language }}</language>
     {{- with site.Copyright }}
@@ -34,9 +35,7 @@
     <lastBuildDate>{{ (time.AsTime .date).Format $rfc | safeHTML }}</lastBuildDate>
     {{- end }}
     <generator>Hugo</generator>
-    {{- with .OutputFormats.Get "podcastrss" }}
-    <itunes:new-feed-url>{{ .Permalink }}</itunes:new-feed-url>
-    {{- end }}
+    <itunes:new-feed-url>{{ $self }}</itunes:new-feed-url>
     <podcast:locked>yes</podcast:locked>
     <podcast:guid>{{ $show.guid }}</podcast:guid>
     <itunes:author>{{ $show.author | transform.XMLEscape | safeHTML }}</itunes:author>
@@ -66,8 +65,8 @@
       <enclosure url="{{ $base }}{{ .file }}" length="{{ int .length }}" type="audio/mpeg" />
       <guid isPermaLink="false">{{ .guid }}</guid>
       <pubDate>{{ (time.AsTime .date).Format $rfc | safeHTML }}</pubDate>
-      <itunes:duration>{{ int .duration }}</itunes:duration>
-      <itunes:episode>{{ int .number }}</itunes:episode>
+      <itunes:duration>{{ .duration }}</itunes:duration>
+      <itunes:episode>{{ .number }}</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
