@@ -33,7 +33,7 @@ hugo server -D
 hugo --gc --minify
 ```
 
-Requires [Hugo](https://gohugo.io/installation/) (extended edition) and [Node.js](https://nodejs.org/) 20 or newer (production builds run on Node 22).
+Requires [Hugo](https://gohugo.io/installation/) and [Node.js](https://nodejs.org/) 20 or newer (production builds run on Node 22).
 
 ### Writing a new blog post
 
