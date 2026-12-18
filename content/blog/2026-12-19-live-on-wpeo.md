@@ -9,7 +9,7 @@ tags:
   - ministry
   - ugo
 cover: "OFReport/2026-12-19-live-on-wpeo/radio-mic-unsplash"
-caption: "Photo by Jacob Hodgson on Unsplash"
+caption: "Photo by [Jacob Hodgson](https://unsplash.com/@hodgsons?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/black-and-gray-microphone-with-stand-5ULLwpOS5V8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)"
 slug: "2026-12-19-live-on-wpeo"
 draft: false
 ---
