@@ -18,7 +18,7 @@ This Monday, December 21, I'll be a guest on _The Good Word_, the weekday mornin
 
 We'll talk about what life in Ukraine looks like this winter, what Christmas is like here, and what God has been doing through [Ukraine Gospel Outreach](https://ugoproject.org), our ministry of bringing the Gospel and practical aid to villages near the front lines.
 
-## How to listen
+## How to Listen
 
 The interview airs live at **7:00 AM Central** on Monday, December 21.
 
@@ -35,8 +35,8 @@ For those listening from farther afield, 7:00 AM Central works out to:
 
 If you can't listen live, WPEO posts each day's program online afterward, and I'll add the link here once it's up.
 
-## Please pray
+## How You Can Pray
 
-Would you pray for the conversation on Monday? Pray that it would be clear and honest about what is happening in Ukraine, and that it would point listeners to the Lord Jesus Christ, who is at work here even in the hardest places.
+Pray for our conversation on Monday, that God would use it to encourage believers and inspire support for the Gospel's advance in Ukraine. These are pivotal days for Ukraine, and a time of great opportunity for the Gospel. We are so grateful for the privilege of representing Christ in this beautiful land.
 
 Thank you for following along with us, and Merry Christmas from Lviv!
