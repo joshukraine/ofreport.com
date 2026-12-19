@@ -37,6 +37,6 @@ If you can't listen live, WPEO posts each day's program online afterward, and I'
 
 ## How You Can Pray
 
-Pray for our conversation on Monday, that God would use it to encourage believers and inspire support for the Gospel's advance in Ukraine. These are pivotal days for Ukraine, and a time of great opportunity for the Gospel. We are so grateful for the privilege of representing Christ in this beautiful land.
+Pray for our conversation on Monday, that God would use it to encourage believers and inspire support for the work here. These are pivotal days for Ukraine, and a time of great opportunity for the Gospel. We are so grateful for the privilege of representing Christ in this beautiful land.
 
 Thank you for following along with us, and Merry Christmas from Lviv!
