@@ -1,9 +1,9 @@
 ---
-title: "Live on WPEO Radio This Monday"
+title: "My Interview on WPEO Radio"
 date: "2026-12-19"
 author: "Joshua Steele"
 description: >-
-  This Monday, December 21, I'll be joining Mark Hutchison live on WPEO radio in Peoria, Illinois, to talk about life in Ukraine this Christmas, the war, and what God is doing through Ukraine Gospel Outreach. Here's how to listen, wherever you are.
+  On Monday, December 21, I joined guest host Mark Hutchison live on WPEO radio in Peoria, Illinois, to talk about how Kelsie and I met, my path to the mission field, the war, and what God is doing through Ukraine Gospel Outreach. The replay is now online.
 tags:
   - announcements
   - ministry
@@ -14,29 +14,26 @@ slug: "2026-12-19-live-on-wpeo"
 draft: false
 ---
 
-This Monday, December 21, I'll be a guest on _The Good Word_, the weekday morning program on WPEO radio in Peoria, Illinois. Mark Hutchison is hosting, and it will be my third time on WPEO. I'm grateful to the station for having me back.
+On Monday, December 21, I was a guest on _The Good Word_, the weekday morning program on WPEO radio in Peoria, Illinois. Mark Hutchison was the guest host, and it was my third time on WPEO. I'm grateful to the station for having me back.
 
-We'll talk about what life in Ukraine looks like this winter, what Christmas is like here, and what God has been doing through [Ukraine Gospel Outreach](https://ugoproject.org), our ministry of bringing the Gospel and practical aid to villages near the front lines.
+The interview has aired, and the replay is now online.
 
-## How to Listen
+{{< button href="https://www.wpeo.com/tgw-feed/wcrlls8kmfsgmkd-jj7em-hwh6p-7tea5-2pby4-a3pty-z5clz" text="Listen to the Replay" external=true >}}
 
-The interview airs live at **7:00 AM Central** on Monday, December 21.
+Our conversation starts about four and a half minutes into the recording.
 
-- **In central Illinois:** tune in to WPEO on 103.9 FM (Peoria), 97.7 FM (East Peoria) or 98.3 FM (Bloomington–Champaign).
-- **Anywhere else:** listen live online at wpeo.com.
+## What We Talked About
 
-{{< button href="https://www.wpeo.com/listen-now" text="Listen Live" external=true >}}
+We talked about how Kelsie and I met, my path to the mission field, including short-term missions, and what it means to trust God there. My mother-in-law, Cynthia Bailey-Powell, tells the story of how Kelsie and I met in her book, [_Across Twelve Time Zones_](https://cynthiabaileypowell.com/books/).
 
-For those listening from farther afield, 7:00 AM Central works out to:
+We also talked about the war and the plight of the Ukrainian people, and I shared a little about _Bible First_ and _Good and Evil_. I described what God has been doing through [Ukraine Gospel Outreach](https://ugoproject.org), our ministry of bringing the Gospel and practical aid to villages near the front lines, and what it's like to visit de-occupied villages in southern and eastern Ukraine.
 
-- **US Eastern:** 8:00 AM
-- **US Pacific:** 5:00 AM
-- **Kyiv:** 3:00 PM
+We closed with a challenge to get involved in missions, whether in Ukraine or somewhere else.
 
-If you can't listen live, WPEO posts each day's program online afterward, and I'll add the link here once it's up.
+> "The atrocities that these people are suffering daily are horrendous, and yet the opportunities for the Gospel are incredible."
 
 ## How You Can Pray
 
-Pray for our conversation on Monday, that God would use it to encourage believers and inspire support for the work here. These are pivotal days for Ukraine, and a time of great opportunity for the Gospel. We are so grateful for the privilege of representing Christ in this beautiful land.
+Pray that God would use our conversation to encourage believers and to call more people into missions. Pray, too, for the people of Ukraine as the war goes on. These are pivotal days for Ukraine. We are so grateful for the privilege of representing Christ in this beautiful land.
 
 Thank you for following along with us, and Merry Christmas from Lviv!
