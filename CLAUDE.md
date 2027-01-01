@@ -25,6 +25,7 @@ Additional conventions:
 
 - Commit messages use Conventional Commits format but do NOT reference issue numbers. Issue linking happens in the PR description via "Closes #N".
 - Small, unrelated housekeeping changes (typos, README updates) can be committed directly to main without an issue or PR.
+- **Project board:** ["OFReport.com-Hugo Development"](https://github.com/users/joshukraine/projects/2). The rules for moving cards are in the global `CLAUDE.md` under "Project Board".
 
 ## Build Commands
 
